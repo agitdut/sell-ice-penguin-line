@@ -1,8 +1,8 @@
 # Sell Ice to a Penguin in One Line
 
-[![make.fun](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun/c/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
-[![Bounty](https://img.shields.io/badge/bounty-%242-green)](https://make.fun/c/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+[![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/agitdut/sell-ice-penguin-line/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+[![reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/agitdut/sell-ice-penguin-line/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 
 Entry for the make.fun bounty
 [u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624](https://make.fun/c/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624):
